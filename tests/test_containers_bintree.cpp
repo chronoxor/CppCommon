@@ -21,7 +21,7 @@ struct MyBinTreeNode
     MyBinTreeNode* parent;
     MyBinTreeNode* left;
     MyBinTreeNode* right;
-    char balance;
+    signed char balance;
     size_t level;
     bool rb;
 
